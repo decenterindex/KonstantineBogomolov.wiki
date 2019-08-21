@@ -7,5 +7,5 @@
 [**Публичное место** - _(0011)_](https://github.com/decenterindex/KonstantineBogomolov/wiki/Senses-Top:Reflections:Public-Place/)
 
 ***
-GOW: 10|**0001**|0000|00000000|0000|00000|0000|**0**
+GOW: 10|**0011**|0000|00000000|0000|00000|0000|**0**
 ***
